@@ -1,0 +1,10 @@
+1. For repetition consider li element(list)
+2. Margin: outside box/container-space
+3. Padding: Inside box/container-space
+4. Element which has default padding/margin: ul, li, ol, dl
+5. Use * selector for resetting all element properties
+6. padding/margin format:  padding/margin: 5px 5px 5px 5px; //top right bottom left
+7. Aligning block level elements horizontally use- display: inline-block;
+8. Aligning block level elements horizontally use- float: left/right/none;
+9. Use "text-align:center;" for parent selectors (make sure the children selectors have value (display: inline-block;)
+
