@@ -8,4 +8,6 @@
 8. Aligning block level elements horizontally use- float: left/right/none;
 9. Use "text-align:center;" for parent selectors (make sure the children selectors have value (display: inline-block;)
 10. Use span only for few words.
-
+11. <form action="http://ihome.ust.hk/~rossiter/cgi-bin/show_everything.php" > - tells which file will call on action perform(Submit)
+12. method="get" : used only for small texts, value gets passed in url
+13. method="post": used for larget text in pages, value does not get passed in url
