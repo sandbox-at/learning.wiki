@@ -10,4 +10,5 @@
 10. Use span only for few words.
 11. <form action="http://ihome.ust.hk/~rossiter/cgi-bin/show_everything.php" > - tells which file will call on action perform(Submit)
 12. method="get" : used only for small texts, value gets passed in url
-13. method="post": used for larget text in pages, value does not get passed in url
+13. method="post": used for large text in pages, value does not get passed in url
+14. input type="button" - normal button while input type="submit" is submit button
