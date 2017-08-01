@@ -18,3 +18,5 @@ input type="date"
 input type="time"
 input type="color"
 input type="range"
+16. If you use the POST method, you will see nothing.
+If you use the GET method when submitting the form, you will see everything you submitted by the form in the QUERY_STRING and the REQUEST_URI.
