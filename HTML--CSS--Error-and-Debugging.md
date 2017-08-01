@@ -1,2 +1,2 @@
 1. the image preview does not work. What's happening?
-Due to security issue, your browser blocked the loading of the JavaScript file. The easiest solution is to download the HTML file to your local hard disk and run it from there.
+Ans. Due to security issue, your browser blocked the loading of the JavaScript file. The easiest solution is to download the HTML file to your local hard disk and run it from there.
