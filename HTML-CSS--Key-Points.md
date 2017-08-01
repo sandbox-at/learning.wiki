@@ -12,3 +12,9 @@
 12. method="get" : used only for small texts, value gets passed in url
 13. method="post": used for large text in pages, value does not get passed in url
 14. input type="button" - normal button while input type="submit" is submit button
+15. HTML5 form element: 
+input type="number"
+input type="date"
+input type="time"
+input type="color"
+input type="range"
