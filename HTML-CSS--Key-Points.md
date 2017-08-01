@@ -7,4 +7,5 @@
 7. Aligning block level elements horizontally use- display: inline-block;
 8. Aligning block level elements horizontally use- float: left/right/none;
 9. Use "text-align:center;" for parent selectors (make sure the children selectors have value (display: inline-block;)
+10. Use span only for few words.
 
