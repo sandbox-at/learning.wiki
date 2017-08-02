@@ -2,4 +2,5 @@
 2. How to Jump to another page at specific location?Does it support .(class name) to identify and jump to section by default?
 Ans: <a href="webpage #location(id of element)>Click here</a>
 3. How to add vertical spacing between two list items?
+Ans: Add margin-bottom: to create spacing between list items
 
