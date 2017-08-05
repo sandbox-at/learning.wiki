@@ -28,4 +28,5 @@ c. class selector(.myClass{})
 d. element selector(a{} ,div{})
 
 ### CSS positioning:
-
+position:relative - means containing block (placeholder)
+position : absolute- means position w.r.t relative block
