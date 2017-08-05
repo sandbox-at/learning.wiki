@@ -31,3 +31,4 @@ d. element selector(a{} ,div{})
 position:relative - means containing block (placeholder)
 position : absolute- means position w.r.t relative block
 position: static means will be positioned w.r.t browser frame
+z-index:1 - the higher number z index element will appear in front of lower number z index
