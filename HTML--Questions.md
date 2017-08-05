@@ -3,4 +3,7 @@
 Ans: <a href="webpage #location(id of element)>Click here</a>
 3. How to add vertical spacing between two list items?
 Ans: Add margin-bottom: to create spacing between list items
+4. What is the difference between:
+a. two independent divs- one has relative positioning
+b. div inside div- inner div has position:relative
 
