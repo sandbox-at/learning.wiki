@@ -21,3 +21,9 @@ input type="range"
 16. If you use the POST method, you will see nothing.
 If you use the GET method when submitting the form, you will see everything you submitted by the form in the QUERY_STRING and the REQUEST_URI.
 17. Create circle using css: add width and height as same. and set border-radius 50%
+18. Precedence which tells which rule will apply first for CSS:
+a. style selector(inline-style ie. <div style="color:red">
+b. id selector(#myId{})
+c. class selector(.myClass{})
+d. element selector(a{} ,div{})
+
