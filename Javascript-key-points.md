@@ -1,0 +1,23 @@
+### Data type:
+// primitives values in javascript:
+// 1. string
+// 2. number
+// 3. boolean
+// 4. NaN
+// 5. undefined
+// 6. null
+
+operator to check datatype of a variable is "typeof"
+
+***
+if variable is created without using var keyword, it's available globally(global variable).
+`function run() {
+    var temp = '123';
+    temp2 = '345';
+}
+
+run();
+console.log('temp2 = ', temp2);// temp2 is created without using the 'var' keyword. so it is availabel globally
+console.log('temp = ', temp); // temp variable is created as a local variable for the function run. so it is not available here.
+
+// NOTE :- ALWAYS USE 'var' KEYWORD WHEN YOU DECLARE A VARIABLE`
