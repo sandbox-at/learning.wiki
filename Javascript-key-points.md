@@ -10,6 +10,7 @@
 operator to check datatype of a variable is "typeof"
 
 ***
+### Local and Global variable
 if variable is created without using var keyword, it's available globally(global variable).
 `function run() {
     var temp = '123';
