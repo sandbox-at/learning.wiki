@@ -35,3 +35,4 @@ position: fixed means will be positioned at specified coordinate
 z-index:1 - the higher number z index element will appear in front of lower number z index
 #CSS wrapping and size:
 1. Always provide outer page wrapper width
+2. Preferred way of defining outer container width is fluid(%)
