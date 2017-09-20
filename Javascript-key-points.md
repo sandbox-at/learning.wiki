@@ -32,3 +32,6 @@ console.log('temp = ', temp); // temp variable is created as a local variable fo
             }
 
 If we need to app;y style, we can't use css property with hyphen e.g: use fontSize instead of font-size
+e.g:  <script>
+           document.getElementById("changeText").style.fontSize="50px";
+        </script>
