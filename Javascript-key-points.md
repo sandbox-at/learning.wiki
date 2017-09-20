@@ -22,3 +22,13 @@ console.log('temp2 = ', temp2);// temp2 is created without using the 'var' keywo
 console.log('temp = ', temp); // temp variable is created as a local variable for the function run. so it is not available here.
 
 // NOTE :- ALWAYS USE 'var' KEYWORD WHEN YOU DECLARE A VARIABLE`
+
+
+## Manipulation by Javascript
+
+	<script type="text/javascript">
+        	document.getElementById("changeText").onclick = function() {
+            	document.getElementById("text").innerHTML = "This Is Javascript!";
+            }
+
+If we need to app;y style, we can't use css property with hyphen e.g: use fontSize instead of font-size
