@@ -38,4 +38,17 @@ z-index:1 - the higher number z index element will appear in front of lower numb
 1. Always provide outer page wrapper width
 2. Preferred way of defining outer container width is fluid(%)
 3. Don't forget to clear float from parent container if child is using float by :overflow: hidden;
-4. 
+#### HTML -5- Canvas
+<canvas> tag is used to draw graphics, on the fly, via scripting (usually JavaScript)
+getContext() method returns an object that provides methods and properties for drawing on the canvas
+fillStyle	Sets or returns the color, gradient, or pattern used to fill the drawing
+strokeStyle	Sets or returns the color, gradient, or pattern used for strokes
+shadowColor	Sets or returns the color to use for shadows
+shadowBlur	Sets or returns the blur level for shadows
+shadowOffsetX	Sets or returns the horizontal distance of the shadow from the shape
+shadowOffsetY	Sets or returns the vertical distance of the shadow from the shape
+
+createLinearGradient()	Creates a linear gradient (to use on canvas content)
+createPattern()	Repeats a specified element in the specified direction
+createRadialGradient()	Creates a radial/circular gradient (to use on canvas content)
+addColorStop()	Specifies the colors and stop positions in a gradient object
