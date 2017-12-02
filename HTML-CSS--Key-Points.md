@@ -35,7 +35,7 @@ While writing CSS class is preferable than id for reuse purpose
 em is the relative size unit. 1 em means same font size as of default(body- font size)
 Style closest to element takes priority
 e.g: inline style takes higher priority than the internal/external css style
-
+line-height is relative to the font-size. line-height:1.2 means 1.2 times of font size gap between two lines
 ### CSS positioning:
 position:relative - creates outer container to position other element 
 position : absolute- means position w.r.t relative block
