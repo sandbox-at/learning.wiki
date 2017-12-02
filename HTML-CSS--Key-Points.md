@@ -30,6 +30,9 @@
 1. c. class selector(.myClass{})
 1. d. element selector(a{} ,div{})
 
+## CSS
+While writing CSS class is preferable than id for reuse purpose
+
 ### CSS positioning:
 position:relative - creates outer container to position other element 
 position : absolute- means position w.r.t relative block
