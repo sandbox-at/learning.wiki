@@ -1,34 +1,34 @@
-1. For repetition consider li element(list)
-2. Margin: outside box/container-space
-3. Padding: Inside box/container-space
-4. Element which has default padding/margin: ul, li, ol, dl
-Block level element: has default structure,appears once in a line 
-Inline element foes along with the text
-Block level element can't reside inside inline element
-5. Use * selector for resetting all element properties
-6. padding/margin format:  padding/margin: 5px 5px 5px 5px; //top right bottom left
-7. Aligning block level elements horizontally use- display: inline-block;
-8. Aligning block level elements horizontally use- float: left/right/none;. Always make all the siblings to float: left if elements needs to be aligned left properly and make parent container overflow as hidden.
-9. Use "text-align:center;" for parent selectors (make sure the children selectors have value (display: inline-block;)
-10. Use span only for few words.
-11. form action="http://ihome.ust.hk/~rossiter/cgi-bin/show_everything.php"  - tells which file will call on action perform(Submit)
-12. method="get" : used only for small texts, value gets passed in url
-13. method="post": used for large text in pages, value does not get passed in url
-14. input type="button" - normal button while input type="submit" is submit button
-15. HTML5 form element: 
-input type="number"
-input type="date"
-input type="time"
-input type="color"
-input type="range"
-16. If you use the POST method, you will see nothing.
-If you use the GET method when submitting the form, you will see everything you submitted by the form in the QUERY_STRING and the REQUEST_URI.
-17. Create circle using css: add width and height as same. and set border-radius 50%
-18. Precedence which tells which rule will apply first for CSS:
-a. style selector(inline-style ie. <div style="color:red">
-b. id selector(#myId{})
-c. class selector(.myClass{})
-d. element selector(a{} ,div{})
+1. 1. For repetition consider li element(list)
+1. 2. Margin: outside box/container-space
+1. 3. Padding: Inside box/container-space
+1. 4. Element which has default padding/margin: ul, li, ol, dl
+1. Block level element: has default structure,appears once in a line 
+1. Inline element foes along with the text
+1. Block level element can't reside inside inline element
+1. 5. Use * selector for resetting all element properties
+1. 6. padding/margin format:  padding/margin: 5px 5px 5px 5px; //top right bottom left
+1. 7. Aligning block level elements horizontally use- display: inline-block;
+1. 8. Aligning block level elements horizontally use- float: left/right/none;. Always make all the siblings to float: left if elements needs to be aligned left properly and make parent container overflow as hidden.
+1. 9. Use "text-align:center;" for parent selectors (make sure the children selectors have value (display: inline-block;)
+1. 10. Use span only for few words.
+1. 11. form action="http://ihome.ust.hk/~rossiter/cgi-bin/show_everything.php"  - tells which file will call on action perform(Submit)
+1. 12. method="get" : used only for small texts, value gets passed in url
+1. 13. method="post": used for large text in pages, value does not get passed in url
+1. 14. input type="button" - normal button while input type="submit" is submit button
+1. 15. HTML5 form element: 
+1. input type="number"
+1. input type="date"
+1. input type="time"
+1. input type="color"
+1. input type="range"
+1. 16. If you use the POST method, you will see nothing.
+1. If you use the GET method when submitting the form, you will see everything you submitted by the form in the QUERY_STRING and the REQUEST_URI.
+1. 17. Create circle using css: add width and height as same. and set border-radius 50%
+1. 18. Precedence which tells which rule will apply first for CSS:
+1. a. style selector(inline-style ie. <div style="color:red">
+1. b. id selector(#myId{})
+1. c. class selector(.myClass{})
+1. d. element selector(a{} ,div{})
 
 ### CSS positioning:
 position:relative - creates outer container to position other element 
