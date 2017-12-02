@@ -32,6 +32,7 @@
 
 ## CSS
 While writing CSS class is preferable than id for reuse purpose
+em is the relative size unit. 1 em means same font size as of default(body- font size)
 
 ### CSS positioning:
 position:relative - creates outer container to position other element 
