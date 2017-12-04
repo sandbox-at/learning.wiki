@@ -43,6 +43,9 @@ Pseudo element(double colon): p::first-letter{}- refer first character/letter of
 a:visited{}
 a:hover{}
 ***
+**Gradient:**
+background-image: linear-gradient(start color,end color)
+e.g: background-image:linear gradient(#ffffff,#999999)
 ***
 ### CSS positioning:
 position:relative - creates outer container to position other element 
