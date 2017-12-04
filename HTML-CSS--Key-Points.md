@@ -46,6 +46,9 @@ a:hover{}
 **Gradient:**
 background-image: linear-gradient(start color,end color)
 e.g: background-image:linear gradient(#ffffff,#999999)
+For left to right: background-image:linear gradient(to right,#ffffff,#999999)
+***
+**Opacity and Transparency:**
 ***
 ### CSS positioning:
 position:relative - creates outer container to position other element 
