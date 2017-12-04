@@ -43,7 +43,7 @@ Pseudo element(double colon): p::first-letter{}- refer first character/letter of
 a:visited{}
 a:hover{}
 ***
-
+***
 ### CSS positioning:
 position:relative - creates outer container to position other element 
 position : absolute- means position w.r.t relative block
