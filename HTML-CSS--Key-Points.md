@@ -37,7 +37,9 @@ Style closest to element takes priority
 e.g: inline style takes higher priority than the internal/external css style
 line-height is relative to the font-size. line-height:1.2 means 1.2 times of font size gap between two lines
 
-Pseudo selector
+**Pseudo selector**
+Pseudo Class(single colon): section p:first-child{} - refers selection of first child of paragraph under section
+Pseudo element(double colon): p::first-letter{}- refer first character/letter of all the paragraphs
 ***
 
 ### CSS positioning:
