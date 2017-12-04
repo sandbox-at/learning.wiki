@@ -40,6 +40,8 @@ line-height is relative to the font-size. line-height:1.2 means 1.2 times of fon
 **Pseudo selector**
 Pseudo Class(single colon): section p:first-child{} - refers selection of first child of paragraph under section
 Pseudo element(double colon): p::first-letter{}- refer first character/letter of all the paragraphs
+a:visited{}
+a:hover{}
 ***
 
 ### CSS positioning:
