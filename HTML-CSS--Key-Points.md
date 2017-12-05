@@ -54,6 +54,9 @@ For left to right: background-image:linear gradient(to right,#ffffff,#999999)
 Margins- whitespace around an element,
 Padding - space between content and border,
 Border around an element
+Never add fixed height
+Width and height can only be added on block level element
+
 
 ***
 ### CSS positioning:
