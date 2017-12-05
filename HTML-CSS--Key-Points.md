@@ -64,10 +64,11 @@ To clear the float you can add another div after the one which uses float. Add c
 We can utilize the clear fix for this:
 
 `.class:after{content:"";display:table;clear:both}`
-
-
-
-
+***
+**Box Sizing:** Even if we add padding box size will remain same.
+e.g `box-sizing:border-box`
+_For applying box-sizing universal_
+`*,*:before,*:after {box-sizing:inherit}`
 ***
 ### CSS positioning:
 position:relative - creates outer container to position other element 
