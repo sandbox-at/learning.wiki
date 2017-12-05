@@ -50,6 +50,12 @@ For left to right: background-image:linear gradient(to right,#ffffff,#999999)
 ***
 **Opacity and Transparency:**
 ***
+**CSS Layout Model**
+Margins- whitespace around an element,
+Padding - space between content and border,
+Border around an element
+
+***
 ### CSS positioning:
 position:relative - creates outer container to position other element 
 position : absolute- means position w.r.t relative block
