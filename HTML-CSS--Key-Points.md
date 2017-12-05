@@ -60,6 +60,11 @@ With no positioning applied- content of document flow in source order as in the 
 **Float:** allows element to flow around each other,text wrapping around image,create columns in layout. Float requires
 clearing to stop the element from further floating up
 Can't add top /bottom margin for inline element
+To clear the float you can add another div after the one which uses float. Add clear:left/right/both for added new div
+We can utilize the clear fix for this:
+
+`.class:after{content:"";display:table;clear:both}`
+
 
 
 
