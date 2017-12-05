@@ -57,7 +57,8 @@ Border around an element
 Never add fixed height
 Width and height can only be added on block level element
 With no positioning applied- content of document flow in source order as in the html
-**Float:**
+**Float:** allows element to flow around each other,text wrapping around image,create columns in layout. Float requires
+clearing to stop the element from further floating up
 
 
 
