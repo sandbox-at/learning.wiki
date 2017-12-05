@@ -56,6 +56,7 @@ Padding - space between content and border,
 Border around an element
 Never add fixed height
 Width and height can only be added on block level element
+With no positioning applied- content of document flow in source order as in the html
 
 
 ***
